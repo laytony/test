@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package tutorial;
+
+message UserInfo {
+  int32 uid = 1;
+  string name = 2;
+  bool is_nebula_user = 3;
+  repeated int64 browsed_photo_ids = 4;
+}
+
+message BrowseSet {
+  repeated int64 browsed_ids = 1;
+}
+
+message GetRequest {
+  UserInfo user = 1;
+  BrowseSet browse_set = 2;
+  int32 page = 3;
+}
+
+message GetResponse {
+  int32 code = 1;
+  string msg = 2;
+  repeated string photo_urls = 3;
+}

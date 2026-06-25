@@ -1,0 +1,3 @@
+/Users/ray/kuaishou/test/test_pb/build/CMakeFiles/test_pb.dir
+/Users/ray/kuaishou/test/test_pb/build/CMakeFiles/edit_cache.dir
+/Users/ray/kuaishou/test/test_pb/build/CMakeFiles/rebuild_cache.dir
